@@ -28,12 +28,9 @@ Every later change on `main` is published by itself after a few minutes.
 
 On GitHub, open the file, press the pencil, change the text, and press **Commit changes**. Also change the "Last updated" date: it is at the top of the page and in the footer.
 
-## From draft to final
+## Search engines
 
-Do this in all six `.html` files when the texts are final:
-
-1. Remove the block `<div class="draft">...</div>`.
-2. Remove the line `<meta name="robots" content="noindex">`, so that search engines may list the pages.
+Every page has the line `<meta name="robots" content="noindex">`: it asks search engines not to list the page. To have the pages listed, remove that line in all six `.html` files.
 
 ## Try it on a computer
 

@@ -53,10 +53,6 @@ img, svg { max-width: 100%; }
 }
 .skip:focus { top: 0; }
 
-/* Draft notice */
-.draft { background: var(--butter); color: var(--coffee); font-size: .95rem; }
-.draft p { margin: 0; padding: .6rem 0; }
-
 /* Header */
 .site-head { position: sticky; top: 0; z-index: 5; background: var(--paper); border-bottom: 2px solid var(--edge); }
 .site-head .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 68px; }
@@ -211,6 +207,6 @@ th { font-weight: 900; }
 }
 
 @media print {
-  .site-head, .toc, .draft, .btn { display: none; }
+  .site-head, .toc, .btn { display: none; }
   body { background: #fff; }
 }
